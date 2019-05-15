@@ -1,11 +1,11 @@
 **Chidi Ewenike**
-_Project Manager_
+_Project Manager/Lead_
 
 **Charles Schnelz**
 _Software Lead_
 
 **Miles Aikens**
-_Software and Android Lead_
+_Software/Android Lead_
 
 **Jason Ku**
 _Software Lead_
