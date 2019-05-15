@@ -18,19 +18,11 @@ _iOS Lead_
 **Richa Gadgil **
 
 **Michael Fekadu**
-
 **Kalen Goo**
-
 **Tyler Herzog**
-
 **Max Mohammadi**
-
 **Brett Nelson**
-
 **Viet Nguyen**
-
 **Samuel Sachnoff**
-
 **Austin Silveria**
-
 **John Waidhofer**
