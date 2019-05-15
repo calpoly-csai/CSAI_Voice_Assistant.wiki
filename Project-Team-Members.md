@@ -15,7 +15,7 @@ _iOS Lead_
 
 **Nathan Irwin**
 
-**Richa Gadgil **
+**Richa Gadgil**
 
 **Michael Fekadu**
 **Kalen Goo**
