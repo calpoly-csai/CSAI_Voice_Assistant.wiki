@@ -14,14 +14,23 @@ _Software Lead_
 _iOS Lead_
 
 **Nathan Irwin**
+
 **Richa Gadgil **
 
 **Michael Fekadu**
+
 **Kalen Goo**
+
 **Tyler Herzog**
+
 **Max Mohammadi**
+
 **Brett Nelson**
+
 **Viet Nguyen**
+
 **Samuel Sachnoff**
+
 **Austin Silveria**
+
 **John Waidhofer**
