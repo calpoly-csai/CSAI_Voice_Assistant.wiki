@@ -1,36 +1,36 @@
-**Chidi Ewenike**
+**Chidi Ewenike** - 
 _Project Manager/Lead_
 
-**Charles Schnelz**
+**Charles Schnelz** - 
 _Software Lead_
 
-**Miles Aikens**
+**Miles Aikens** - 
 _Software/Android Lead_
 
-**Jason Ku**
+**Jason Ku** - 
 _Software Lead_
 
-**Ryan Elliot**
+**Ryan Elliot** - 
 _iOS Lead_
 
-**Nathan Irwin**
+**Nathan Irwin** - 
 
-**Richa Gadgil**
+**Richa Gadgil** - 
 
-**Michael Fekadu**
+**Michael Fekadu** - 
 
-**Kalen Goo**
+**Kalen Goo** - 
 
-**Tyler Herzog**
+**Tyler Herzog** - 
 
-**Max Mohammadi**
+**Max Mohammadi** - 
 
-**Brett Nelson**
+**Brett Nelson** - 
 
-**Viet Nguyen**
+**Viet Nguyen** - 
 
-**Samuel Sachnoff**
+**Samuel Sachnoff** - 
 
-**Austin Silveria**
+**Austin Silveria** - 
 
-**John Waidhofer**
+**John Waidhofer** - 
