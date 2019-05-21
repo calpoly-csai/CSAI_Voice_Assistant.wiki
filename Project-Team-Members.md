@@ -5,32 +5,43 @@ _Project Manager/Lead_
 _Software Lead_
 
 **Miles Aikens** - 
-_Software/Android Lead_
+_Software/Android Development Lead_
 
 **Jason Ku** - 
 _Software Lead_
 
 **Ryan Elliot** - 
-_iOS Lead_
+_iOS Development Lead_
 
 **Nathan Irwin** - 
+_General Lead_
 
 **Richa Gadgil** - 
+_Natural Language Processing Lead_
 
 **Michael Fekadu** - 
+_Data Management Lead/Software Developer_
 
 **Kalen Goo** - 
+_Software Developer_
 
 **Tyler Herzog** - 
+_Hardware/Software Developer_
 
 **Max Mohammadi** - 
+_Software Developer_
 
 **Brett Nelson** - 
+_Software Developer_
 
 **Viet Nguyen** - 
+_Software Developer_
 
 **Samuel Sachnoff** - 
+_Software Developer_
 
 **Austin Silveria** - 
+_Software Developer_
 
 **John Waidhofer** - 
+_Hardware/Software Developer_
