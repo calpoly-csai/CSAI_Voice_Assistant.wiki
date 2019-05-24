@@ -20,7 +20,7 @@ _General Lead_
 _Natural Language Processing Lead_
 
 **Michael Fekadu** - 
-_Data Management Lead/Software Developer_
+_Data Lead/Software Developer_
 
 **Kalen Goo** - 
 _Software Developer_
