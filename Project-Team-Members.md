@@ -22,13 +22,13 @@ _Natural Language Processing Lead_
 **Michael Fekadu** - 
 _Data Lead/Software Developer_
 
-**Kalen Goo** - 
+[**Kalen Goo**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/kalen_goo_profile.html) - 
 _Software Developer_
 
 **Tyler Herzog** - 
 _Hardware/Software Developer_
 
-**Max Mohammadi** - 
+[**Max Mohammadi**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/max_mohammadi_profile.html) - 
 _Software Developer_
 
 **Brett Nelson** - 
