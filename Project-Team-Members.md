@@ -1,10 +1,10 @@
-[**Chidi Ewenike** - ](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/chidi_ewenike_profile.html)
+[**Chidi Ewenike**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/chidi_ewenike_profile.html) - 
 _Project Manager/Lead_
 
 **Charles Schnelz** - 
 _Software Lead_
 
-**Miles Aikens** - 
+[**Miles Aikens**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/miles_aikens_profile.html) - 
 _Software/Android Development Lead_
 
 **Jason Ku** - 
