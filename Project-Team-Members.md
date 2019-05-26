@@ -1,4 +1,4 @@
-**Chidi Ewenike** - 
+[**Chidi Ewenike**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/chidi_ewenike_profile.html)
 _Project Manager/Lead_
 
 **Charles Schnelz** - 
