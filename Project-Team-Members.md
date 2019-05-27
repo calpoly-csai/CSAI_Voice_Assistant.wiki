@@ -7,7 +7,7 @@ _Software Lead_
 [**Miles Aikens**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/miles_aikens_profile.html) - 
 _Software/Android Development Lead_
 
-**Jason Ku** - 
+[**Jason Ku**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/jason_ku_profile.html) - 
 _Software Lead_
 
 **Ryan Elliot** - 
@@ -34,7 +34,7 @@ _Software Developer_
 **Brett Nelson** - 
 _Software Developer_
 
-**Viet Nguyen** - 
+[**Viet Nguyen**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/viet_nguyen_profile.html) - 
 _Software Developer_
 
 **Samuel Sachnoff** - 
