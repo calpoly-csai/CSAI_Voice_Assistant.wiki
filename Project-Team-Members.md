@@ -20,7 +20,7 @@ _General Lead_
 _Natural Language Processing Lead_
 
 **Michael Fekadu** - 
-_Data Lead/Software Developer_
+_Data Lead_<
 
 [**Kalen Goo**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/kalen_goo_profile.html) - 
 _Software Developer_
