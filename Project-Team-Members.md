@@ -13,14 +13,15 @@ _Software Lead_
 **Ryan Elliot** - 
 _iOS Development Lead_
 
+**Michael Fekadu** - 
+_Data Lead_
+
 **Nathan Irwin** - 
 _General Lead_
 
 **Richa Gadgil** - 
 _Natural Language Processing Lead_
 
-**Michael Fekadu** - 
-_Data Lead_
 
 [**Kalen Goo**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/kalen_goo_profile.html) - 
 _Software Developer_
@@ -34,13 +35,20 @@ _Software Developer_
 **Brett Nelson** - 
 _Software Developer_
 
+[**Kevin Nottberg**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/kevin_nottberg_profile.html) -
+_Software Developer_
+
 [**Viet Nguyen**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/viet_nguyen_profile.html) - 
 _Software Developer_
 
 **Samuel Sachnoff** - 
 _Software Developer_
 
-**Austin Silveria** - 
+[**Austin Silveria**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/austin_silveria_profile.html
+) - 
+_Software Developer_
+
+[**Cameron Toy**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/cameron_toy_profile.html) -
 _Software Developer_
 
 **John Waidhofer** - 
