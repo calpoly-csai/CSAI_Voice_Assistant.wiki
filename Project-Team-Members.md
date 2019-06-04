@@ -26,7 +26,7 @@ _Natural Language Processing Lead_
 [**Kalen Goo**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/kalen_goo_profile.html) - 
 _Software Developer_
 
-**Tyler Herzog** - 
+[**Tyler Herzog**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/tyler_herzog_profile.html) - 
 _Hardware/Software Developer_
 
 [**Max Mohammadi**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/max_mohammadi_profile.html) - 
