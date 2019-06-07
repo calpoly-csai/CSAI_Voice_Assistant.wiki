@@ -20,7 +20,7 @@ _Data Lead_
 _General Lead_
 
 **Richa Gadgil** - 
-_Natural Language Processing Lead_
+_General Lead_
 
 
 [**Kalen Goo**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/kalen_goo_profile.html) - 
