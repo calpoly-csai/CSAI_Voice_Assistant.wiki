@@ -51,5 +51,5 @@ _Software Developer_
 [**Cameron Toy**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/cameron_toy_profile.html) -
 _Software Developer_
 
-**John Waidhofer** - 
+[**John Waidhofer**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/john_waidhofer_profile.html) - 
 _Hardware/Software Developer_
