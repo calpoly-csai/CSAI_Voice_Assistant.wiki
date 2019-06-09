@@ -16,12 +16,14 @@ _iOS Development Lead_
 [**Michael Fekadu**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/michael_fekadu_profile.html)-
 _Data Lead_
 
-**Nathan Irwin** - 
-_General Lead_
+[**John Waidhofer**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/john_waidhofer_profile.html) - 
+_Web Development Lead_
 
 **Richa Gadgil** - 
-_General Lead_
+_Natural Language Processing Lead_
 
+**Nathan Irwin** - 
+_General Lead_
 
 [**Kalen Goo**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/kalen_goo_profile.html) - 
 _Software Developer_
@@ -51,5 +53,4 @@ _Software Developer_
 [**Cameron Toy**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/cameron_toy_profile.html) -
 _Software Developer_
 
-[**John Waidhofer**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/john_waidhofer_profile.html) - 
-_Hardware/Software Developer_
+
