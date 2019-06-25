@@ -34,7 +34,7 @@ _Hardware/Software Developer_
 [**Max Mohammadi**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/max_mohammadi_profile.html) - 
 _Software Developer_
 
-**Brett Nelson** - 
+[**Brett Nelson**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/brett_nelson_profile.html) - 
 _Software Developer_
 
 [**Kevin Nottberg**](http://htmlpreview.github.com/?https://github.com/calpoly-csai/member_bios/blob/master/bios/kevin_nottberg_profile.html) -
