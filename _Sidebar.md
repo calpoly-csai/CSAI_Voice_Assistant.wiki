@@ -1,4 +1,6 @@
-[**Home**](https://github.com/calpoly-csai/CSAI_Voice_Assistant/wiki)
+[**Home**](https://github.com/calpoly-csai/wiki/wiki)
+
+[**Voice Assistant Home**](https://github.com/calpoly-csai/CSAI_Voice_Assistant/wiki)
 
 [**Architecture Overview**](https://github.com/calpoly-csai/CSAI_Voice_Assistant/wiki/Architecture-Overview)
 
