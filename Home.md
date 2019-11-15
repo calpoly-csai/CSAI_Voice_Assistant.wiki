@@ -1,6 +1,9 @@
 # Welcome to the CSAI Voice Assistant Wiki!
 You can get back to the general wiki [here](https://github.com/calpoly-csai/wiki/wiki).
 
+## Team Members
+* [Nimbus Team Members](https://github.com/calpoly-csai/CSAI_Voice_Assistant/wiki/Team_Members)
+
 ## Meeting Slides
 * [Nimbus Introduction](https://drive.google.com/file/d/1USWbx5W4pofa4q5jXLQNewbKV5Fsv22_/view?usp=sharing)
 * [Data](https://drive.google.com/file/d/15_AOz2GyZMpMAUI1kUDcSa7zUC4Z94ON/view?usp=sharing)
@@ -9,5 +12,5 @@ You can get back to the general wiki [here](https://github.com/calpoly-csai/wiki
 * [Natural Language Processing](https://drive.google.com/file/d/1tzgO_Ds46NrE3_iol2i7pb7oS72Qhz9n/view?usp=sharing)
 
 ## Troubleshooting
-* [Nimbus Troubleshooting Wiki Page](https://github.com/calpoly-csai/CSAI_Voice_Assistant/wiki/Troubleshooting)
+* [Nimbus Troubleshooting](https://github.com/calpoly-csai/CSAI_Voice_Assistant/wiki/Troubleshooting)
 
