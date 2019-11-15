@@ -2,7 +2,7 @@
 You can get back to the general wiki [here](https://github.com/calpoly-csai/wiki/wiki).
 
 ## Team Members
-* [Nimbus Team Members](https://github.com/calpoly-csai/CSAI_Voice_Assistant/wiki/Team_Members)
+* [Nimbus Team Members](https://github.com/calpoly-csai/CSAI_Voice_Assistant/wiki/Project-Team-Members)
 
 ## Meeting Slides
 * [Nimbus Introduction](https://drive.google.com/file/d/1USWbx5W4pofa4q5jXLQNewbKV5Fsv22_/view?usp=sharing)
