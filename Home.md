@@ -1,5 +1,5 @@
-# Welcome to the CSAI Voice Assistant (Nimbus) Wiki!
-### You can get back to the general wiki [here](https://github.com/calpoly-csai/wiki/wiki).
+# Welcome to the CSAI Voice Assistant Wiki!
+You can get back to the general wiki [here](https://github.com/calpoly-csai/wiki/wiki).
 
 ## Meeting Slides
 * [Nimbus Introduction](https://drive.google.com/file/d/1USWbx5W4pofa4q5jXLQNewbKV5Fsv22_/view?usp=sharing)
