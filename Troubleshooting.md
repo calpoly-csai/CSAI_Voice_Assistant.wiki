@@ -13,5 +13,5 @@ OSError: [WinError 193] %1 is not a valid Win32 applications
 ```
 
 1. pip uninstall numpy
-2. Download the wheel: numpy‑1.16.3+mkl‑cp37‑cp37m‑win_amd64.whl from https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
-3. pip install on the wheel in the directory that it is in
+1. Download the wheel: numpy‑1.16.3+mkl‑cp37‑cp37m‑win_amd64.whl from https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
+1. pip install on the wheel in the directory that it is in
