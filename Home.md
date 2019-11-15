@@ -1,4 +1,9 @@
-Welcome to the CSAI_Voice_Assistant wiki!
+# Welcome to the CSAI Voice Assistant (Nimbus) Wiki!
+### You can get back to the general wiki [here](https://github.com/calpoly-csai/wiki/wiki).
 
-
-[Link to general CSAI wiki](https://github.com/calpoly-csai/wiki/wiki)
+## Meeting Slides
+* [Nimbus Introduction](https://drive.google.com/file/d/1USWbx5W4pofa4q5jXLQNewbKV5Fsv22_/view?usp=sharing)
+* [Data](https://drive.google.com/file/d/15_AOz2GyZMpMAUI1kUDcSa7zUC4Z94ON/view?usp=sharing)
+* [Audio Processing](https://drive.google.com/file/d/1HQ_SJRYXSPabRAKO3rjkZT6LHi1S8Lo6/view?usp=sharing)
+* [Neural Networks](https://drive.google.com/file/d/1kRoJz9Zz3-00QHRQ3Kyi0OJYEaRcdtP9/view?usp=sharing)
+* [Natural Language Processing](https://drive.google.com/file/d/1tzgO_Ds46NrE3_iol2i7pb7oS72Qhz9n/view?usp=sharing)
