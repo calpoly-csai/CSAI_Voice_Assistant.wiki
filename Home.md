@@ -7,3 +7,7 @@ You can get back to the general wiki [here](https://github.com/calpoly-csai/wiki
 * [Audio Processing](https://drive.google.com/file/d/1HQ_SJRYXSPabRAKO3rjkZT6LHi1S8Lo6/view?usp=sharing)
 * [Neural Networks](https://drive.google.com/file/d/1kRoJz9Zz3-00QHRQ3Kyi0OJYEaRcdtP9/view?usp=sharing)
 * [Natural Language Processing](https://drive.google.com/file/d/1tzgO_Ds46NrE3_iol2i7pb7oS72Qhz9n/view?usp=sharing)
+
+## Troubleshooting
+* [Nimbus Troubleshooting Wiki Page](https://github.com/calpoly-csai/CSAI_Voice_Assistant/wiki/Troubleshooting)
+
