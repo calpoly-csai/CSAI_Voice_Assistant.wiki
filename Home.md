@@ -11,6 +11,9 @@ You can get back to the general wiki [here](https://github.com/calpoly-csai/wiki
 * [Neural Networks](https://drive.google.com/file/d/1kRoJz9Zz3-00QHRQ3Kyi0OJYEaRcdtP9/view?usp=sharing)
 * [Natural Language Processing](https://drive.google.com/file/d/1tzgO_Ds46NrE3_iol2i7pb7oS72Qhz9n/view?usp=sharing)
 
+## Tutorials and Guides
+* [Setting up a MySQL Database with Google Cloud Platform](https://github.com/calpoly-csai/wiki/wiki/How-To-Install-and-Set-Up-a-Remote-MySQL-5.7-Database-and-Python-3.6-on-Ubuntu-18.04-with-Google-Cloud-Platform)
+
 ## Troubleshooting
 * [Nimbus Troubleshooting](https://github.com/calpoly-csai/CSAI_Voice_Assistant/wiki/Troubleshooting)
 
